@@ -1,32 +1,25 @@
 package cn.wolfcode.ai.domain;
 
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class ChatResponse {
     private String answer;
-    private String model;
-    private boolean mock;
-
-    public String getAnswer() {
-        return answer;
-    }
-
-    public void setAnswer(String answer) {
+    private String sessionId;
+    private String conversationId;
+    // 兼容旧代码：只传 answer
+    public ChatResponse(String answer) {
         this.answer = answer;
     }
 
-    public String getModel() {
-        return model;
-    }
-
-    public void setModel(String model) {
-        this.model = model;
-    }
-
-    public boolean isMock() {
-        return mock;
-    }
-
-    public void setMock(boolean mock) {
-        this.mock = mock;
+    // 可选：更直观的工厂方法
+    public static ChatResponse of(String sessionId, String answer,String conversationId) {
+        return new ChatResponse(answer, sessionId,conversationId);
     }
 }
 

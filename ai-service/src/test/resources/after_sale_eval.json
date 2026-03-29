@@ -1,0 +1,562 @@
+[
+{
+"question": "商品收到后几天内可以无理由退货？",
+"goldRuleId": "RETURN_7D"
+},
+{
+"question": "我想退货，但已经过了好几天了，还能退吗？",
+"goldRuleId": "RETURN_7D"
+},
+{
+"question": "如果衣服吊牌剪了，但没穿过，还能7天无理由退吗？",
+"goldRuleId": "RETURN_7D"
+},
+{
+"question": "退货需要什么条件？",
+"goldRuleId": "RETURN_7D"
+},
+{
+"question": "我买的东西不想要了，是不是不管什么情况都能7天退？",
+"goldRuleId": "RETURN_7D"
+},
+{
+"question": "拆封过的商品还能退货吗？",
+"goldRuleId": "RETURN_OPENED"
+},
+{
+"question": "我把包装拆开了，但东西没用过，可以退不？",
+"goldRuleId": "RETURN_OPENED"
+},
+{
+"question": "如果是买的内衣，拆封试穿了一下，能退吗？",
+"goldRuleId": "RETURN_OPENED"
+},
+{
+"question": "退货时对商品有什么要求？",
+"goldRuleId": "RETURN_OPENED"
+},
+{
+"question": "我买的护肤品拆开试了试，觉得不合适，能退吗？",
+"goldRuleId": "RETURN_OPENED"
+},
+{
+"question": "退货运费由谁承担？",
+"goldRuleId": "RETURN_FREIGHT"
+},
+{
+"question": "退货的话，寄回去的邮费谁出呀？",
+"goldRuleId": "RETURN_FREIGHT"
+},
+{
+"question": "如果是质量问题退货，运费还要我自己出吗？",
+"goldRuleId": "RETURN_FREIGHT"
+},
+{
+"question": "退货要收费吗？",
+"goldRuleId": "RETURN_FREIGHT"
+},
+{
+"question": "我申请了换货，运费怎么算？",
+"goldRuleId": "RETURN_FREIGHT"
+},
+{
+"question": "退款一般多久到账？",
+"goldRuleId": "REFUND_TIME"
+},
+{
+"question": "钱啥时候能退回来啊？",
+"goldRuleId": "REFUND_TIME"
+},
+{
+"question": "退货已经寄回去了，也显示签收了，多久能退款？",
+"goldRuleId": "REFUND_TIME"
+},
+{
+"question": "退款处理需要多长时间？",
+"goldRuleId": "REFUND_TIME"
+},
+{
+"question": "订单取消后，退款什么时候到？",
+"goldRuleId": "REFUND_TIME"
+},
+{
+"question": "保修期内维修需要什么条件？",
+"goldRuleId": "WARRANTY"
+},
+{
+"question": "我手机用了一年坏了，还能免费修吗？",
+"goldRuleId": "WARRANTY"
+},
+{
+"question": "如果是自己不小心摔坏的，能保修吗？",
+"goldRuleId": "WARRANTY"
+},
+{
+"question": "产品保修需要提供什么？",
+"goldRuleId": "WARRANTY"
+},
+{
+"question": "电器坏了，怎么申请售后维修？",
+"goldRuleId": "WARRANTY"
+},
+{
+"question": "退款会退到哪里？",
+"goldRuleId": "REFUND_METHOD"
+},
+{
+"question": "退的钱是原路返回吗？",
+"goldRuleId": "REFUND_METHOD"
+},
+{
+"question": "我原来用微信支付的，退款能退到银行卡吗？",
+"goldRuleId": "REFUND_METHOD"
+},
+{
+"question": "退款方式是什么样的？",
+"goldRuleId": "REFUND_METHOD"
+},
+{
+"question": "退款成功后，钱是怎么给我的？",
+"goldRuleId": "REFUND_METHOD"
+},
+{
+"question": "退货支持上门取件吗？",
+"goldRuleId": "RETURN_PICKUP"
+},
+{
+"question": "我想退货，快递能上门来拿吗？",
+"goldRuleId": "RETURN_PICKUP"
+},
+{
+"question": "我家在乡下，能上门取件吗？",
+"goldRuleId": "RETURN_PICKUP"
+},
+{
+"question": "退货怎么寄回去？",
+"goldRuleId": "RETURN_PICKUP"
+},
+{
+"question": "退货时是自己寄还是有人上门取？",
+"goldRuleId": "RETURN_PICKUP"
+},
+{
+"question": "退货时赠品需要一起退回吗？",
+"goldRuleId": "RETURN_GIFT"
+},
+{
+"question": "买的时候送了小样，退货时赠品要退吗？",
+"goldRuleId": "RETURN_GIFT"
+},
+{
+"question": "如果赠品已经用了，还能退货吗？",
+"goldRuleId": "RETURN_GIFT"
+},
+{
+"question": "退货对赠品有什么要求？",
+"goldRuleId": "RETURN_GIFT"
+},
+{
+"question": "退货时送的礼物没退，会扣钱吗？",
+"goldRuleId": "RETURN_GIFT"
+},
+{
+"question": "物流显示签收但我没收到货怎么办？",
+"goldRuleId": "LOGISTICS_ABNORMAL"
+},
+{
+"question": "快递显示到了，但我没找到，怎么办？",
+"goldRuleId": "LOGISTICS_ABNORMAL"
+},
+{
+"question": "物流好几天没更新了，可以退款吗？",
+"goldRuleId": "LOGISTICS_ABNORMAL"
+},
+{
+"question": "物流异常怎么处理？",
+"goldRuleId": "LOGISTICS_ABNORMAL"
+},
+{
+"question": "包裹丢失了怎么办？",
+"goldRuleId": "LOGISTICS_ABNORMAL"
+},
+{
+"question": "收到商品发错了怎么办？",
+"goldRuleId": "RETURN_WRONG_DELIVERY"
+},
+{
+"question": "我买的红色，发过来是蓝色，怎么处理？",
+"goldRuleId": "RETURN_WRONG_DELIVERY"
+},
+{
+"question": "少发了一件商品，需要我自己承担运费吗？",
+"goldRuleId": "RETURN_WRONG_DELIVERY"
+},
+{
+"question": "发错货了怎么解决？",
+"goldRuleId": "RETURN_WRONG_DELIVERY"
+},
+{
+"question": "收到的货不对，能要求赔偿吗？",
+"goldRuleId": "RETURN_WRONG_DELIVERY"
+},
+{
+"question": "特殊商品支持7天无理由退货吗？",
+"goldRuleId": "RETURN_SPECIAL"
+},
+{
+"question": "我买的生鲜不想要了，能退吗？",
+"goldRuleId": "RETURN_SPECIAL"
+},
+{
+"question": "定制衣服不合适可以退吗？",
+"goldRuleId": "RETURN_SPECIAL"
+},
+{
+"question": "哪些商品不支持无理由退货？",
+"goldRuleId": "RETURN_SPECIAL"
+},
+{
+"question": "虚拟商品能退货吗？",
+"goldRuleId": "RETURN_SPECIAL"
+},
+{
+"question": "内衣试穿后能退货吗？",
+"goldRuleId": "REFUND_UNDERWEAR"
+},
+{
+"question": "内裤拆了包装但没穿，能退不？",
+"goldRuleId": "REFUND_UNDERWEAR"
+},
+{
+"question": "如果内衣有质量问题，可以退吗？",
+"goldRuleId": "REFUND_UNDERWEAR"
+},
+{
+"question": "贴身衣物退货有什么特殊规定？",
+"goldRuleId": "REFUND_UNDERWEAR"
+},
+{
+"question": "袜子买了不想要了，能退吗？",
+"goldRuleId": "REFUND_UNDERWEAR"
+},
+{
+"question": "手机激活了还能退货吗？",
+"goldRuleId": "REFUND_CCC"
+},
+{
+"question": "刚买的电脑拆开用了两天，觉得卡，能退吗？",
+"goldRuleId": "REFUND_CCC"
+},
+{
+"question": "耳机拆封试听了一下，不影响二次销售可以退吗？",
+"goldRuleId": "REFUND_CCC"
+},
+{
+"question": "3C产品退货条件是什么？",
+"goldRuleId": "REFUND_CCC"
+},
+{
+"question": "买的平板不想要了，能7天无理由退吗？",
+"goldRuleId": "REFUND_CCC"
+},
+{
+"question": "购买后降价了能申请价保吗？",
+"goldRuleId": "PRICE_PROTECTION"
+},
+{
+"question": "刚买的东西就降价了，能退差价吗？",
+"goldRuleId": "PRICE_PROTECTION"
+},
+{
+"question": "如果是在价保期内降价了，怎么申请补偿？",
+"goldRuleId": "PRICE_PROTECTION"
+},
+{
+"question": "价格保护怎么操作？",
+"goldRuleId": "PRICE_PROTECTION"
+},
+{
+"question": "商品降价了，能退款吗？",
+"goldRuleId": "PRICE_PROTECTION"
+},
+{
+"question": "商家迟迟不发货怎么办？",
+"goldRuleId": "DELAY_SHIPPING"
+},
+{
+"question": "买的东西好几天了还没发货，有赔偿吗？",
+"goldRuleId": "DELAY_SHIPPING"
+},
+{
+"question": "预售商品延迟发货有赔偿吗？",
+"goldRuleId": "DELAY_SHIPPING"
+},
+{
+"question": "延迟发货怎么赔偿？",
+"goldRuleId": "DELAY_SHIPPING"
+},
+{
+"question": "卖家没按时发货，我能投诉吗？",
+"goldRuleId": "DELAY_SHIPPING"
+},
+{
+"question": "换货运费谁承担？",
+"goldRuleId": "RETURN_EXCHANGE"
+},
+{
+"question": "想换尺码，寄回去的邮费谁出？换新的邮费呢？",
+"goldRuleId": "RETURN_EXCHANGE"
+},
+{
+"question": "如果是质量问题换货，运费怎么算？",
+"goldRuleId": "RETURN_EXCHANGE"
+},
+{
+"question": "换货流程是怎样的？",
+"goldRuleId": "RETURN_EXCHANGE"
+},
+{
+"question": "我买了衣服想换颜色，需要自己出运费吗？",
+"goldRuleId": "RETURN_EXCHANGE"
+},
+{
+"question": "退款时使用的优惠券会退回吗？",
+"goldRuleId": "REFUND_COUPON"
+},
+{
+"question": "我用了红包付款，退货了红包还能用吗？",
+"goldRuleId": "REFUND_COUPON"
+},
+{
+"question": "如果优惠券过期了，退款时会补偿吗？",
+"goldRuleId": "REFUND_COUPON"
+},
+{
+"question": "退款后优惠券怎么处理？",
+"goldRuleId": "REFUND_COUPON"
+},
+{
+"question": "退款时京豆会退回来吗？",
+"goldRuleId": "REFUND_COUPON"
+},
+{
+"question": "如何补开发票？",
+"goldRuleId": "INVOICE_ISSUE"
+},
+{
+"question": "买的时候没要发票，现在还能开吗？",
+"goldRuleId": "INVOICE_ISSUE"
+},
+{
+"question": "发票抬头写错了能改吗？",
+"goldRuleId": "INVOICE_ISSUE"
+},
+{
+"question": "发票没收到怎么办？",
+"goldRuleId": "INVOICE_ISSUE"
+},
+{
+"question": "电子发票怎么获取？",
+"goldRuleId": "INVOICE_ISSUE"
+},
+{
+"question": "海淘商品可以无理由退货吗？",
+"goldRuleId": "CROSS_BORDER_RETURN"
+},
+{
+"question": "买的海外直邮的东西不想要了，能退吗？",
+"goldRuleId": "CROSS_BORDER_RETURN"
+},
+{
+"question": "保税仓发货的商品退货需要自己承担税费吗？",
+"goldRuleId": "CROSS_BORDER_RETURN"
+},
+{
+"question": "跨境商品退货有什么特殊要求？",
+"goldRuleId": "CROSS_BORDER_RETURN"
+},
+{
+"question": "进口商品退货规则和国内一样吗？",
+"goldRuleId": "CROSS_BORDER_RETURN"
+},
+{
+"question": "大件家具退货运费怎么算？",
+"goldRuleId": "BULKY_ITEM_RETURN"
+},
+{
+"question": "买的床太大了想退，运费谁出？",
+"goldRuleId": "BULKY_ITEM_RETURN"
+},
+{
+"question": "如果是质量问题，大件商品退货还需要自己承担运费吗？",
+"goldRuleId": "BULKY_ITEM_RETURN"
+},
+{
+"question": "大件商品怎么退货？",
+"goldRuleId": "BULKY_ITEM_RETURN"
+},
+{
+"question": "冰箱退货可以上门取件吗？",
+"goldRuleId": "BULKY_ITEM_RETURN"
+},
+{
+"question": "退货时赠品没退会扣多少钱？",
+"goldRuleId": "GIFT_MISSING_DEDUCTION"
+},
+{
+"question": "送的赠品找不到了，退货会扣钱吗？",
+"goldRuleId": "GIFT_MISSING_DEDUCTION"
+},
+{
+"question": "赠品用了还能退吗？会扣多少？",
+"goldRuleId": "GIFT_MISSING_DEDUCTION"
+},
+{
+"question": "赠品缺失怎么扣款？",
+"goldRuleId": "GIFT_MISSING_DEDUCTION"
+},
+{
+"question": "退货时赠品没退，会影响退款吗？",
+"goldRuleId": "GIFT_MISSING_DEDUCTION"
+},
+{
+"question": "怎么查询售后进度？",
+"goldRuleId": "SERVICE_STATUS_QUERY"
+},
+{
+"question": "我申请的退货处理到哪了？",
+"goldRuleId": "SERVICE_STATUS_QUERY"
+},
+{
+"question": "售后申请提交好几天了没消息，怎么办？",
+"goldRuleId": "SERVICE_STATUS_QUERY"
+},
+{
+"question": "售后服务单状态怎么看？",
+"goldRuleId": "SERVICE_STATUS_QUERY"
+},
+{
+"question": "退货进度怎么查？",
+"goldRuleId": "SERVICE_STATUS_QUERY"
+},
+{
+"question": "按系统给的地址退货，结果地址错了怎么办？",
+"goldRuleId": "RETURN_WRONG_ADDRESS"
+},
+{
+"question": "我按退货页面地址寄回去，但商家说地址变了，谁负责？",
+"goldRuleId": "RETURN_WRONG_ADDRESS"
+},
+{
+"question": "如果商家提前通知了新地址，我还用旧地址寄回，损失谁承担？",
+"goldRuleId": "RETURN_WRONG_ADDRESS"
+},
+{
+"question": "退货地址错了怎么办？",
+"goldRuleId": "RETURN_WRONG_ADDRESS"
+},
+{
+"question": "寄错退货地址了，能退款吗？",
+"goldRuleId": "RETURN_WRONG_ADDRESS"
+},
+{
+"question": "商家拒绝退货怎么办？",
+"goldRuleId": "DISPUTE_INTERVENTION"
+},
+{
+"question": "卖家不给退钱，我能找平台介入吗？",
+"goldRuleId": "DISPUTE_INTERVENTION"
+},
+{
+"question": "商家说我影响二次销售不给退，但我认为没有，怎么申诉？",
+"goldRuleId": "DISPUTE_INTERVENTION"
+},
+{
+"question": "平台介入需要什么条件？",
+"goldRuleId": "DISPUTE_INTERVENTION"
+},
+{
+"question": "和卖家协商不成，怎么投诉？",
+"goldRuleId": "DISPUTE_INTERVENTION"
+},
+{
+"question": "化妆品拆封了还能退货吗？",
+"goldRuleId": "COSMETICS_RETURN"
+},
+{
+"question": "口红试色后不喜欢，能退吗？",
+"goldRuleId": "COSMETICS_RETURN"
+},
+{
+"question": "如果化妆品有质量问题，拆封了也能退吧？",
+"goldRuleId": "COSMETICS_RETURN"
+},
+{
+"question": "护肤品退货有什么要求？",
+"goldRuleId": "COSMETICS_RETURN"
+},
+{
+"question": "买的粉底液打开用了，能7天无理由退吗？",
+"goldRuleId": "COSMETICS_RETURN"
+},
+{
+"question": "收到过期食品怎么办？",
+"goldRuleId": "FOOD_EXPIRY"
+},
+{
+"question": "买的零食过期了，能赔偿吗？",
+"goldRuleId": "FOOD_EXPIRY"
+},
+{
+"question": "食品变质了，需要提供什么凭证？",
+"goldRuleId": "FOOD_EXPIRY"
+},
+{
+"question": "食品有问题怎么处理？",
+"goldRuleId": "FOOD_EXPIRY"
+},
+{
+"question": "食品有异物，能退款吗？",
+"goldRuleId": "FOOD_EXPIRY"
+},
+{
+"question": "空调安装后出现故障能退吗？",
+"goldRuleId": "INSTALLED_APPLIANCE"
+},
+{
+"question": "电视安装好了，发现屏幕有坏点，能换吗？",
+"goldRuleId": "INSTALLED_APPLIANCE"
+},
+{
+"question": "如果是安装师傅安装不当导致的问题，谁负责？",
+"goldRuleId": "INSTALLED_APPLIANCE"
+},
+{
+"question": "大家电安装后有问题怎么办？",
+"goldRuleId": "INSTALLED_APPLIANCE"
+},
+{
+"question": "洗衣机安装后不工作了，能退货吗？",
+"goldRuleId": "INSTALLED_APPLIANCE"
+},
+{
+"question": "虚拟商品能退款吗？",
+"goldRuleId": "VIRTUAL_REFUND"
+},
+{
+"question": "买的会员卡不想要了，能退吗？",
+"goldRuleId": "VIRTUAL_REFUND"
+},
+{
+"question": "课程激活了但没看，能退吗？",
+"goldRuleId": "VIRTUAL_REFUND"
+},
+{
+"question": "数字商品退货规则是什么？",
+"goldRuleId": "VIRTUAL_REFUND"
+},
+{
+"question": "充值的话费能退吗？",
+"goldRuleId": "VIRTUAL_REFUND"
+}
+]
